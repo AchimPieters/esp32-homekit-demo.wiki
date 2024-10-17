@@ -1,0 +1,1 @@
+Embark on a journey to create your own HomeKit accessories using the ESP32 microcontroller. This guide is designed for both beginners and advanced users, providing clear instructions to build and customize HomeKit-enabled devices.
